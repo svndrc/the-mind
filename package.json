@@ -1,0 +1,23 @@
+{
+  "name": "the-mind",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npx vite --host\" \"npx tsx server.ts\"",
+    "server": "npx tsx server.ts",
+    "client": "npx vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "concurrently": "^9.2.1",
+    "ws": "^8.19.0"
+  }
+}
